@@ -171,7 +171,6 @@ Professional Focus:
 
 [GitHub Profile](https://github.com/hazemabdelghafor97-cloud)
 
-[Excel Dashboards Portfolio](https://github.com/hazemabdelghafor97-cloud/Excel-Dashboards)
 
 ---
 
